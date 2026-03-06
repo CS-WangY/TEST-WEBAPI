@@ -1,0 +1,11 @@
+﻿################################################################################
+# 此 .gitignore 文件已由 Microsoft(R) Visual Studio 自动创建。
+################################################################################
+
+/.vs
+/.vs/slnx.sqlite
+/.vs/TEST-WEBAPI/v17
+/.vs/TEST-WEBAPI/v17/.wsuo
+/.vs/TEST-WEBAPI/v17/DocumentLayout.backup.json
+/.vs/TEST-WEBAPI/v17/DocumentLayout.json
+/.vs/VSWorkspaceState.json
